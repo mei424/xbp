@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>おすすめスイーツボード</title>
+
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #444444;
+            font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+            margin: 0;
+            line-height: 2;
+        }
+
+        header {
+            background: linear-gradient(to bottom, #ffffff, #fdfdfd);
+            color: #333333;
+            text-align: center;
+            padding: 55px 20px;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        h1 {
+            font-size: 34px;
+            letter-spacing: 3px;
+            margin: 15px 0;
+            color: #2f2f2f;
+        }
+
+        .subtitle {
+            color: #c9a227;
+            font-family: Georgia, serif;
+            letter-spacing: 4px;
+            font-size: 14px;
+        }
+
+        .decoration {
+            color: #d4af37;
+            letter-spacing: 5px;
+            margin: 8px 0;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .main-photo {
+            width: 75%;
+            display: block;
+            margin: 0 auto 40px;
+            padding: 8px;
+            border: 1.5px solid #d4af37;
+            background-color: #ffffff;
+            box-sizing: border-box;
+        }
+
+        h2 {
+            color: #2f2f2f;
+            border-bottom: 1px solid #d4af37;
+            padding-bottom: 12px;
+            margin-top: 50px;
+            font-size: 25px;
+            letter-spacing: 2px;
+        }
+
+        h2 span {
+            color: #c9a227;
+            font-family: Georgia, serif;
+            font-style: italic;
+            margin-right: 12px;
+        }
+
+        h3 {
+            color: #2f2f2f;
+            margin: 5px 0;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin: 25px 0;
+            padding: 25px;
+            background-color: #ffffff;
+            border: 1px solid #eeeeee;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .step img {
+            width: 40%;
+            border: 1px solid #d4af37;
+        }
+
+        .step-text {
+            flex: 1;
+        }
+
+        .step-number {
+            color: #c9a227;
+            font-family: Georgia, serif;
+            font-size: 14px;
+            letter-spacing: 3px;
+        }
+
+        .message {
+            background-color: #ffffff;
+            color: #444444;
+            text-align: center;
+            padding: 40px 25px;
+            margin-top: 50px;
+            border: 2px solid #d4af37;
+            font-size: 19px;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            background-color: #ffffff;
+            color: #c9a227;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+            letter-spacing: 2px;
+            border-top: 1px solid #d4af37;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .step {
+                flex-direction: column;
+                padding: 15px;
+            }
+
+            .step img {
+                width: 100%;
+            }
+
+            .main-photo {
+                width: 100%;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 21px;
+            }
+
+            .message {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="decoration">──── ✦ ────</div>
+        <h1>おすすめスイーツボード</h1>
+        <p class="subtitle">Today's Recommendation</p>
+    </header>
+
+    <main>
+
+        <!-- 完成形の写真 -->
+        <img src="images/sweets1.jpg"
+             class="main-photo"
+             alt="おすすめスイーツボードの完成形">
+
+        <!-- 作ろうと思ったきっかけ -->
+        <h2><span>01</span>作ろうと思ったきっかけ</h2>
+
+        <p>
+            私の班では、「カフェにほぼ毎日、同じ時間に来店し、
+            同じ商品を注文するお客様がいる」という意見が出ました。
+            そこで、いつも同じ商品を注文するお客様にも、
+            さまざまな商品を気軽に試してもらいたいと考えました。
+            店側がおすすめしたい商品を一目で伝えられるものを
+            作りたいと思い、このボードを制作しました。
+        </p>
+
+        <!-- 制作過程 -->
+        <h2><span>02</span>制作過程</h2>
+
+        <div class="step">
+            <img src="images/sweets2.jpg" alt="スケッチ">
+
+            <div class="step-text">
+                <span class="step-number">STEP 01</span>
+                <h3>スケッチ</h3>
+
+                <p>
+                    丸い窓から後ろに置いたスイーツが見えるように、
+                    アーチ型のボードをスケッチしました。
+                </p>
+            </div>
+        </div>
+
+        <div class="step">
+            <img src="images/sweets3.png" alt="ボードのデザイン">
+
+            <div class="step-text">
+                <span class="step-number">STEP 02</span>
+                <h3>ボードのデザイン</h3>
+
+                <p>
+                    Affinityを使用して、アーチ型の外枠と丸い窓を作成しました。
+                    さらに、「本日のおすすめ」の文字や、
+                    金色のナイフ・フォーク・リボンのイラストを作成し、
+                    背景を透過させたうえで、バランスを考えながら配置しました。
+                </p>
+            </div>
+        </div>
+
+        <div class="step">
+            <img src="images/sweets4.png" alt="台座の設計">
+
+            <div class="step-text">
+                <span class="step-number">STEP 03</span>
+                <h3>加工用データと台座の作成</h3>
+
+                <p>
+                    文字や装飾はUV印刷用に、
+                    外枠と丸い窓はレーザーカット用に書き出しました。
+                    また、ボードを自立させるために、
+                    底板1枚と支え2枚で構成される台座を設計しました。
+                </p>
+            </div>
+        </div>
+
+        <div class="step">
+            <img src="images/sweets5.jpg" alt="完成形の裏面">
+
+            <div class="step-text">
+                <span class="step-number">STEP 04</span>
+                <h3>UV印刷</h3>
+
+                <p>
+                    透明なアクリル板を使用したため、
+                    文字や装飾が透けて見えにくくならないように、
+                    同じ形状の白色印刷用データも作成しました。
+                    白色を重ねて印刷することで、
+                    デザインがはっきりと見えるようにしました。
+                </p>
+            </div>
+        </div>
+
+        <!-- 工夫した点 -->
+        <h2><span>03</span>工夫した点</h2>
+
+        <p>
+            丸い窓の周りを細い金色のラインで囲むことで、
+            スイーツが額縁の中に飾られているように見せました。
+            また、台座はボードを差し込むだけで
+            自立させられる構造にしました。
+        </p>
+
+        <!-- 最後のメッセージ -->
+        <div class="message">
+            <div class="decoration">──── ✦ ────</div>
+            <p>
+                冒険できずいつも同じものばかり頼んでしまう人が、<br>
+                他の商品にも挑戦しやすくなりますように！
+            </p>
+        </div>
+
+    </main>
+
+    <footer>
+        おすすめスイーツボード ― 作品紹介
+    </footer>
+
+</body>
+</html>
